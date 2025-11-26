@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>USA JOBS - High Salary Opportunities</title>
+    
+    <style>
+        /* 1. General Reset and Body Style */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+        
+        body {
+            background-color: #f0f0f0; 
+        }
+
+        /* 2. Header Style (Green/Blue Gradient Background) */
+        .main-header {
+            background: linear-gradient(to right, #00796b, #004d40); 
+            color: white;
+            padding: 40px 20px 80px 20px;
+            text-align: center;
+            position: relative; /* For image positioning */
+        }
+
+        .main-header h1 {
+            font-size: 3.5em;
+            margin-bottom: 5px;
+            color: #ffeb3b; 
+            letter-spacing: 3px;
+        }
+
+        .tagline {
+            font-size: 1.2em;
+            margin-bottom: 30px;
+            color: #cfd8dc;
+        }
+        
+        /* Image Section Style (The top banner image) */
+        .visuals {
+            max-width: 900px;
+            margin: 20px auto;
+            /* Placeholder for the top banner image */
+        }
+        
+        .visuals img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+        }
+
+        /* 3. Primary CTA Button Style */
+        .primary-cta-btn {
+            display: inline-block;
+            background-color: #ff9800; 
+            color: white;
+            padding: 15px 35px;
+            text-decoration: none; 
+            border-radius: 50px; 
+            font-size: 1.6em;
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            transition: background-color 0.3s;
+        }
+
+        .primary-cta-btn:hover {
+            background-color: #e68900;
+        }
+
+        /* 4. Job Card Container (Using Flexbox) */
+        .job-categories {
+            padding: 40px 20px;
+            background-color: #e1f5fe; /* Light Blue Background for the section */
+        }
+
+        .job-cards-container {
+            display: flex;
+            flex-wrap: wrap; 
+            gap: 20px; 
+            justify-content: center;
+            margin-top: 30px;
+        }
+
+        /* 5. Individual Job Card Style */
+        .job-card {
+            background-color: white; 
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            padding: 0; /* Remove padding from card body to make image full width */
+            width: 320px; 
+            text-align: center;
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+        
+        .job-card:hover {
+            transform: translateY(-5px); 
+        }
+
+        .job-card img {
+            width: 100%;
+            height: 180px; /* Uniform height for images */
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        .card-content {
+            padding: 0 20px 20px 20px;
+        }
+
+        .job-card h3 {
+            font-size: 1.4em;
+            margin-bottom: 10px;
+            color: #004d40;
+            min-height: 35px;
+        }
+        
+        .job-card .highlight {
+            font-size: 1.1em;
+            color: #d32f2f; 
+            font-weight: bold;
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        /* 6. Secondary CTA Button */
+        .secondary-cta-btn {
+            display: block;
+            background-color: #4caf50; /* Green Button */
+            color: white;
+            padding: 12px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+            margin-top: 15px;
+        }
+
+        .secondary-cta-btn:hover {
+            background-color: #388e3c;
+        }
+
+        /* 7. Footer Style */
+        .main-footer {
+            background-color: #263238;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9em;
+        }
+
+        .main-footer a {
+            color: #81d4fa;
+            text-decoration: none;
+            margin: 0 5px;
+        }
+    </style>
+    </head>
+<body>
+
+    <header class="main-header">
+        <div class="header-content">
+            <h1>🇺🇸 USA JOBS 🇺🇸</h1>
+            <p class="tagline">JOBS USA - THE LATEST JOBS - HIGH SALARY JOBS</p>
+            
+            <div class="visuals">
+                <img src="path/to/top_banner_image.jpg" alt="Diverse workers applying for jobs">
+            </div>
+            
+            <a href="#job-categories" class="primary-cta-btn">
+                APPLY NOW
+            </a>
+        </div>
+    </header>
+
+    <section class="job-categories" id="job-categories">
+        <h2 style="text-align: center; color: #004d40; margin-bottom: 20px;">Available Job Opportunities</h2>
+        <div class="job-cards-container">
+            
+            <div class="job-card">
+                <img src="path/to/housekeeping_image.jpg" alt="Housekeeping Staff">
+                <div class="card-content">
+                    <h3>Housekeeping Jobs</h3>
+                    <p>Opportunities in Hotel and Commercial Cleaning.</p>
+                    <a href="#" class="secondary-cta-btn">Apply Now</a>
+                </div>
+            </div>
+
+            <div class="job-card">
+                 <img src="path/to/aldi_store_image.jpg" alt="ALDI Store Staff">
+                <div class="card-content">
+                    <h3>Apply to ALDI Jobs Today</h3>
+                    <p>Retail and Store Management Positions Available.</p>
+                    <a href="#" class="secondary-cta-btn">Apply Now</a>
+                </div>
+            </div>
+
+            <div class="job-card">
+                 <img src="path/to/fedex_remote_image.jpg" alt="Person working from home">
+                <div class="card-content">
+                    <h3>FedEx Remote Jobs</h3>
+                    <span class="highlight">🔥 UP TO $87/HR 🔥</span>
+                    <p>Data Entry and Customer Support Roles.</p>
+                    <a href="#" class="secondary-cta-btn">Apply Now</a>
+                </div>
+            </div>
+
+            <div class="job-card">
+                 <img src="path/to/wfh_image.jpg" alt="Home office setup">
+                <div class="card-content">
+                    <h3>Work From Home Jobs</h3>
+                    <p>Great opportunity to work remotely from your own home.</p>
+                    <a href="#" class="secondary-cta-btn">Apply Now</a>
+                </div>
+            </div>
+            
+            <div class="job-card">
+                 <img src="path/to/airport_image.jpg" alt="Airport luggage handling">
+                <div class="card-content">
+                    <h3>Highly Paid Jobs at Airports</h3>
+                    <p>Luggage Handling, Security, and Ground Staff Positions.</p>
+                    <a href="#" class="secondary-cta-btn">Apply Now</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 USA Jobs. All Rights Reserved.</p>
+        <p><a href="#">Privacy Policy</a> | <a href="#">Contact Us</a></p>
+    </footer>
+
+</body>
+</html>
